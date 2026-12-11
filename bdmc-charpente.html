@@ -1,0 +1,352 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>BDMC Menuiserie Charpente · Charpentier dans le 64, 40 et 65</title>
+<meta name="description" content="Charpente, toiture, Velux, parquet dans les Pyrénées-Atlantiques, les Landes et les Hautes-Pyrénées.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--brand:#3d405b;--brand-dk:#2a2c40;--accent:#5f9c7f;--on-accent:#ffffff;--tint:#f3f4f1;
+--bg:#ffffff;--fg:#17202a;--muted:#5b6672;--line:#e3e8ec;--radius:14px;
+--display:"Fraunces",system-ui,-apple-system,sans-serif;--body:"DM Sans",system-ui,-apple-system,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.sec{padding-block:clamp(56px,8vw,96px)}
+.sec-head{display:grid;gap:10px;max-width:640px;margin-bottom:40px}
+.sec-head p{color:var(--muted);margin:0}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* bandeau maquette */
+.note{background:var(--fg);color:#fff;font-size:.9rem}
+.note .wrap{display:flex;gap:10px;align-items:center;padding-block:10px}
+.note .ico{width:18px;height:18px;color:var(--accent)}
+.note b{color:#fff}
+
+/* en-tête */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:40px;height:40px;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;font:800 1.1rem var(--display)}
+.brand-name{font:800 1.08rem/1.1 var(--display);color:var(--brand)}
+.brand-name small{display:block;font:500 .78rem var(--body);color:var(--muted)}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 1rem var(--body);padding:14px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn .ico{width:20px;height:20px}
+.btn-accent{background:var(--accent);color:var(--on-accent);box-shadow:0 6px 18px -6px var(--accent)}
+.btn-accent:hover{transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn-sm{padding:10px 16px;font-size:.95rem}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--brand) 0%,var(--brand-dk) 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.08),transparent 65%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,64px);padding-block:clamp(40px,7vw,80px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.1rem,4.8vw,3.5rem);margin-top:14px}
+.hero .lead{font-size:1.15rem;opacity:.86;max-width:52ch;margin:18px 0 0}
+.rating{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:8px 14px;border-radius:999px;font-size:.95rem}
+.stars{position:relative;display:inline-block;letter-spacing:2px;color:rgba(255,255,255,.25);font-size:1rem;line-height:1}
+.stars::before{content:"★★★★★";position:absolute;inset:0;width:var(--pct);overflow:hidden;color:#ffc531;white-space:nowrap}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.4)}
+.checks{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:0;list-style:none;font-size:.95rem;opacity:.9}
+.checks li{display:flex;align-items:center;gap:8px}
+.checks .ico{width:18px;height:18px;color:var(--accent)}
+
+/* formulaire */
+.card-form{background:#fff;color:var(--fg);border-radius:20px;padding:clamp(20px,3vw,30px);box-shadow:0 30px 60px -20px rgba(0,0,0,.45);display:grid;gap:16px}
+.card-form h2{font-size:1.4rem}
+.card-form .sub{color:var(--muted);margin:-8px 0 0;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;border:0;margin:0;padding:0}
+.chips legend{font-size:.85rem;font-weight:600;margin-bottom:8px;padding:0}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.9rem;cursor:pointer;transition:all .15s}
+.chips input:checked+label{background:var(--brand);border-color:var(--brand);color:#fff}
+.chips input:focus-visible+label{outline:3px solid var(--accent);outline-offset:2px}
+.field{display:grid;gap:6px;font-size:.85rem;font-weight:600}
+.field input,.field textarea{font:400 1rem var(--body);padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fbfcfd;color:var(--fg);width:100%}
+.field input:focus,.field textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card-form .btn{width:100%}
+.fine{font-size:.8rem;color:var(--muted);text-align:center;margin:0}
+.ok{display:flex;gap:10px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:14px;font-weight:500}
+.ok .ico{color:var(--brand)}
+
+/* atouts */
+.atouts{background:var(--tint)}
+.atouts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding-block:40px}
+.atout{display:grid;gap:8px;align-content:start}
+.atout .pastille{width:46px;height:46px;border-radius:12px;background:#fff;color:var(--brand);display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.atout h3{font-size:1.05rem}
+.atout p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:grid;gap:12px;align-content:start;transition:border-color .2s,box-shadow .2s}
+.svc:hover{border-color:var(--brand);box-shadow:0 14px 30px -18px rgba(0,0,0,.25)}
+.svc .pastille{width:52px;height:52px;border-radius:14px;background:var(--tint);color:var(--brand);display:grid;place-items:center}
+.svc h3{font-size:1.2rem}
+.svc p{margin:0;color:var(--muted)}
+.svc a{font-weight:600;color:var(--brand);text-decoration:none;margin-top:4px}
+.svc a:hover{text-decoration:underline}
+
+/* étapes */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:#fff;border-radius:var(--radius);padding:26px;border:1px solid var(--line);position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--on-accent);font:800 1rem var(--display);margin-bottom:14px}
+.steps h3{font-size:1.1rem;margin-bottom:6px}
+.steps p{margin:0;color:var(--muted);font-size:.95rem}
+.bg-tint{background:var(--tint)}
+
+/* réalisations */
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px}
+.ph{aspect-ratio:4/3;border-radius:var(--radius);border:2px dashed color-mix(in srgb,var(--brand) 30%,transparent);background:repeating-linear-gradient(135deg,var(--tint) 0 14px,#fff 14px 28px);display:grid;place-items:center;text-align:center;color:var(--brand);font-weight:600;font-size:.9rem;padding:12px;max-width:100%}
+.ph .ico{width:30px;height:30px;margin:0 auto 6px;display:block}
+.gallery .ph:first-child{grid-row:span 2;aspect-ratio:auto}
+
+/* avis */
+.avis{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,60px);align-items:center}
+.score{background:var(--brand);color:#fff;border-radius:20px;padding:36px;display:grid;gap:10px;justify-items:start}
+.score .big{font:800 4rem/1 var(--display)}
+.score .stars{font-size:1.4rem}
+.score p{margin:0;opacity:.85}
+.score .btn{margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.tag{background:var(--tint);color:var(--brand);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.95rem}
+.gallery img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);display:block}
+.gallery img:first-child{grid-row:span 2;aspect-ratio:auto}
+.g8{grid-template-columns:repeat(4,1fr)}.g8 img:first-child{grid-column:span 2;grid-row:span 2}
+.reviews{display:grid;gap:14px;margin-top:22px}
+.review{background:#fff;border-radius:12px;padding:18px 20px;margin:0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.review p{margin:0 0 8px}
+.review cite{font-style:normal;font-weight:600;color:var(--brand);font-size:.9rem}
+.err{background:#fdecea;color:#8a1c12;border-radius:12px;padding:14px;font-weight:500}
+.bg-tint .tag{background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.quote-ph{margin-top:22px;border-left:4px solid var(--accent);padding:6px 0 6px 18px;color:var(--muted);font-style:italic}
+
+/* zone */
+.zone{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+.zone-box,.hours{border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.zone-box .tags{margin-top:16px}
+.hours dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:16px 0 0}
+.hours dt{color:var(--muted)}
+.hours dd{margin:0;font-weight:600}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:820px}
+.faq details{border:1px solid var(--line);border-radius:12px;padding:0 20px;background:#fff}
+.faq summary{cursor:pointer;font-weight:600;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font:400 1.5rem/1 var(--body);color:var(--accent)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 18px;color:var(--muted)}
+
+/* cta final */
+.final{background:var(--accent);color:var(--on-accent)}
+.final .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding-block:48px}
+.final h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.final p{margin:6px 0 0;opacity:.85}
+.final .btn-dark{background:var(--brand);color:#fff}
+.final .btn-ghost{border-color:currentColor}
+
+footer{background:var(--brand-dk);color:rgba(255,255,255,.75);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-block:28px 96px}
+footer a{color:#fff}
+
+/* barre mobile */
+.mbar{display:none}
+@media (max-width:900px){
+  .gallery img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/9}
+  nav{display:none}
+  .hero .wrap,.avis,.zone{grid-template-columns:1fr}
+  .atouts .wrap{grid-template-columns:1fr 1fr}
+  .grid3,.steps{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery .ph:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/9}
+  .head-call{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));box-shadow:0 -8px 24px rgba(0,0,0,.08)}
+  .mbar .btn{padding:13px 10px}
+  .mbar .btn-dark{background:var(--brand);color:#fff}
+}
+@media (max-width:480px){.atouts .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+
+/* thème BDMC : noir + bois */
+:root{--brand:#c58a4f;--brand-dk:#0c0b09;--accent:#c58a4f;--on-accent:#140e07;--tint:#1a1815;--bg:#121110;--fg:#efe9df;--muted:#a59e93;--line:#2d2a26;color-scheme:dark}
+body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.045'/%3E%3C/svg%3E")}
+h1,h2,h3{font-weight:600;letter-spacing:-.015em}
+.btn{border-radius:10px}
+.note{background:#000}
+header{background:rgba(14,13,11,.92);border-bottom-color:var(--line)}
+.mark{border-radius:8px;background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+.brand-name{color:var(--fg);font-weight:600}
+nav a:hover{color:var(--accent)}
+.hero{background:#0f0e0c;color:var(--fg);padding:0}
+.hero::after{display:none}
+.hero h1{color:var(--fg);font-size:clamp(1.7rem,3.2vw,2.5rem);margin-top:18px;max-width:22ch}
+.hero .lead{color:var(--muted);opacity:1;margin-inline:auto}
+.hero .cta-row{justify-content:center}
+.hero .btn-ghost{color:var(--fg);border-color:rgba(239,233,223,.35)}
+.rating{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--fg)}
+.stars{color:rgba(255,255,255,.18)}
+.checks{opacity:1;color:var(--fg);justify-content:center}
+.devis-sec .wrap{max-width:720px}
+.card-form{background:#1b1916;color:var(--fg);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -30px #000}
+.chips label{border-color:var(--line)}
+.chips input:checked+label{color:var(--on-accent)}
+.field input,.field textarea{background:#121110;border-color:var(--line);color:var(--fg)}
+.ok{background:#24201a}
+.atouts{background:#0f0e0c;border-block:1px solid var(--line)}
+.atout .pastille,.svc .pastille{background:#24201a;color:var(--accent);box-shadow:none;border-radius:50%}
+.svc{border-color:var(--line);border-top:3px solid var(--accent);background:#171512;border-radius:12px}
+.svc a{color:var(--accent)}
+.steps li{border:0;border-left:3px solid var(--accent);border-radius:0;background:transparent;padding:4px 0 4px 22px}
+.steps li::before{background:transparent;color:var(--accent);font:600 2.4rem/1 var(--display);width:auto;height:auto;display:block;margin-bottom:10px}
+.ph{background:repeating-linear-gradient(135deg,#1a1815 0 14px,#151311 14px 28px);border-color:#3a342c;color:var(--muted);border-radius:10px}
+.score{background:#1b1916;color:var(--fg);border:1px solid var(--line)}
+.score .big{color:var(--accent);font-weight:600}
+.tag,.bg-tint .tag{background:#24201a;color:var(--fg);box-shadow:none;border:1px solid var(--line)}
+.review{background:#1b1916}
+.zone-box,.hours{border-color:var(--line);background:#171512}
+.zone-box h3{font-size:1rem;margin:20px 0 0;color:var(--accent)}
+.faq details{background:#171512;border-color:var(--line)}
+.final{background:linear-gradient(rgba(12,11,9,.86),rgba(12,11,9,.86)),url(img/bdmc-hero.jpg) center/cover;color:var(--fg)}
+.final .btn-dark{background:var(--accent);color:var(--on-accent)}
+footer{background:#000}
+@media (max-width:900px){
+ .mbar{background:#0f0e0c;border-top-color:var(--line)}
+ .mbar .btn-dark{background:#24201a;color:var(--fg)}
+}
+
+.hero{background:#131110}
+.hero-art{position:relative;aspect-ratio:1920/1008;background:url(img/bdmc-hero.jpg) center/cover}
+@media (min-width:901px){.hero-txt .lead,.hero-txt .checks{display:none}.hero-txt>div[style]{margin-top:14px!important}}
+.hero-txt{position:absolute;left:50%;right:3%;bottom:5%;display:grid;justify-items:center;text-align:center}
+.hero h1{font-size:clamp(1.5rem,2.4vw,2.2rem);margin:0;max-width:24ch}
+.hero .lead{font-size:1rem;margin-top:10px}
+.hero .cta-row{margin-top:20px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:900px){
+ .hero-art{aspect-ratio:auto;min-height:0;max-height:none;background:none}
+ .hero-art::before{content:"";display:block;aspect-ratio:900/1180;background:url(img/bdmc-hero-mobile.jpg) top/100% auto no-repeat;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
+ .hero-txt{position:static;padding:0 20px 36px;margin-top:-24px}
+}
+@media (min-width:901px) and (max-width:1150px){.hero h1{font-size:1.35rem}.hero .cta-row{margin-top:12px}.hero-txt>div[style]{display:none}}
+.tag-etc{background:transparent!important;border-style:dashed!important;color:var(--muted)!important}
+</style></head><body>
+<div class="note"><div class="wrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/></svg><span><b>Maquette préparée pour BDMC Menuiserie Charpente.</b> Tout est modifiable : textes, couleurs, photos, services, tarifs.</span></div></div>
+
+<header><div class="wrap">
+  <a class="brand" href="#top"><span class="mark">B</span><span class="brand-name">BDMC Menuiserie Charpente<small>Charpente · 64 · 40 · 65</small></span></a>
+  <nav><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#avis">Avis</a><a href="#faq">Questions</a></nav>
+  <a class="btn btn-accent btn-sm head-call" href="tel:+33638465824"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 38 46 58 24</a>
+</div></header>
+
+<section class="hero" id="top"><div class="hero-art">
+  <span class="sr-only">BDMC Menuiserie Charpente</span>
+  <div class="hero-txt">
+    <h1>Charpente et menuiserie dans le 64, le 40 et le 65</h1>
+    <p class="lead">Charpente, toiture, Velux, parquet : un travail du bois soigné, expliqué étape par étape, de Pau aux Landes et aux Hautes-Pyrénées.</p>
+    <div class="cta-row">
+      <a class="btn btn-accent" href="tel:+33638465824"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler le 06 38 46 58 24</a>
+      <a class="btn btn-ghost" href="#devis">Devis gratuit en ligne</a>
+    </div>
+    <div style="margin-top:22px"><span class="rating"><span class="stars" style="--pct:100%" aria-label="5,0 sur 5">★★★★★</span><b>5,0/5</b> · 6 avis Google</span></div>
+    <ul class="checks"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Devis gratuit</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>64 · 40 · 65</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Lun–ven</li></ul>
+  </div>
+</div></section>
+
+<section class="sec devis-sec"><div class="wrap">
+  <form class="card-form" id="devis" novalidate>
+    <h2>Demande de devis gratuit</h2>
+    <p class="sub">Réponse rapide, sans engagement.</p>
+    <fieldset class="chips"><legend>Type de travaux</legend><input type="radio" name="type" id="t0" value="Charpente / toiture" checked><label for="t0">Charpente / toiture</label><input type="radio" name="type" id="t1" value="Velux"><label for="t1">Velux</label><input type="radio" name="type" id="t2" value="Terrasse / parquet"><label for="t2">Terrasse / parquet</label><input type="radio" name="type" id="t4" value="Fenêtres / portes"><label for="t4">Fenêtres / portes</label><input type="radio" name="type" id="t5" value="Fuite urgente"><label for="t5">Fuite urgente</label><input type="radio" name="type" id="t3" value="Autre"><label for="t3">Autre</label></fieldset>
+    <div class="row2">
+      <label class="field" for="nom">Votre nom<input id="nom" name="nom" autocomplete="name" placeholder="Marie Dupont" required></label>
+      <label class="field" for="tel">Téléphone<input id="tel" name="telephone" type="tel" autocomplete="tel" placeholder="06 12 34 56 78" required></label>
+    </div>
+    <label class="field" for="ville">Commune<input id="ville" name="commune" placeholder="Pau, Dax, Tarbes…"></label>
+    <label class="field" for="msg">Votre besoin<textarea id="msg" name="besoin" rows="3" placeholder="Décrivez en quelques mots…"></textarea></label>
+    <button class="btn btn-accent" type="submit">Envoyer ma demande</button>
+    <p class="fine">Vos coordonnées servent uniquement à vous recontacter.</p>
+    <div class="ok" id="ok" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Merci ! Votre demande est bien partie. BDMC vous recontacte rapidement.</span></div>
+    <div class="err" id="err" hidden>L'envoi n'a pas fonctionné. Appelez directement le 06 38 46 58 24.</div>
+  </form>
+</div></section>
+
+<section class="atouts"><div class="wrap"><div class="atout"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6.5A6.5 6.5 0 1 0 17 17.5M4 10h9M4 14h9"/></svg></div><h3>Devis gratuit et clair</h3><p>Le prix est annoncé et validé avant les travaux. Pas de surprise.</p></div><div class="atout"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Réponse rapide</h3><p>Un appel ou une demande en ligne : on vous recontacte vite.</p></div><div class="atout"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Travail soigné</h3><p>Chantier propre, finitions vérifiées, conseils honnêtes.</p></div><div class="atout"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Artisan du Sud-Ouest</h3><p>Basé à Pau, on intervient dans tout le 64, le 40 et le 65.</p></div></div></section>
+
+<section class="sec" id="services"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Nos missions</span><h2>Des projets solides, sur mesure</h2><p>Qualité, rigueur, confiance : du petit dépannage à la charpente complète, toujours avec un devis gratuit et clair.</p></div>
+  <div class="grid3"><article class="svc"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M6 9.5V20h12V9.5"/></svg></div><h3>Charpente et faîtage</h3><p>Changement de faîtage, charpente neuve ou à reprendre, carports et abris.</p><a href="#devis">Demander un devis →</a></article><article class="svc"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M6 9.5V20h12V9.5"/></svg></div><h3>Toiture et anti-mousse</h3><p>Nettoyage complet de toiture et traitement anti-mousse durable.</p><a href="#devis">Demander un devis →</a></article><article class="svc"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M6 9.5V20h12V9.5"/></svg></div><h3>Velux</h3><p>Remplacement ou pose de fenêtres de toit, étanchéité soignée.</p><a href="#devis">Demander un devis →</a></article><article class="svc"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M6 9.5V20h12V9.5"/></svg></div><h3>Terrasse bois et parquet</h3><p>Terrasses en bois et parquets posés avec des finitions impeccables.</p><a href="#devis">Demander un devis →</a></article><article class="svc"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M6 9.5V20h12V9.5"/></svg></div><h3>Fenêtres, portes, volets</h3><p>Pose de menuiseries intérieures et extérieures, sur mesure.</p><a href="#devis">Demander un devis →</a></article><article class="svc"><div class="pastille"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M6 9.5V20h12V9.5"/></svg></div><h3>Recherche de fuite en urgence</h3><p>Une fuite en toiture ? Intervention rapide pour trouver et stopper l'origine.</p><a href="#devis">Demander un devis →</a></article></div>
+</div></section>
+
+<section class="sec bg-tint"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Comment ça marche</span><h2>Simple, en 3 étapes</h2></div>
+  <ol class="steps"><li><h3>Vous décrivez votre besoin</h3><p>Par téléphone ou avec le formulaire, en 2 minutes. Une photo aide beaucoup.</p></li><li><h3>Vous recevez votre devis</h3><p>Gratuit, détaillé et sans engagement. Vous décidez tranquillement.</p></li><li><h3>On intervient</h3><p>À la date convenue, avec un chantier laissé propre.</p></li></ol>
+</div></section>
+
+<section class="sec" id="realisations"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Réalisations</span><h2>Nos derniers chantiers</h2><p>Charpentes, terrasses, menuiseries : quelques chantiers réalisés par BDMC.</p></div>
+  <div class="gallery g8"><img src="img/bdmc-chantier-1.jpg" alt="Charpente de carport en bois" loading="lazy"><img src="img/bdmc-chantier-2.jpg" alt="Charpente de toiture neuve" loading="lazy"><img src="img/bdmc-chantier-3.jpg" alt="Charpente en cours de pose" loading="lazy"><img src="img/bdmc-chantier-4.jpg" alt="Terrasse en bois" loading="lazy"><img src="img/bdmc-chantier-5.jpg" alt="Pose de baie vitrée" loading="lazy"><img src="img/bdmc-chantier-6.jpg" alt="Parquet en point de Hongrie" loading="lazy"><img src="img/bdmc-chantier-7.jpg" alt="Menuiserie et porte en bois" loading="lazy"><img src="img/bdmc-chantier-8.jpg" alt="Toiture en tuiles" loading="lazy"></div>
+</div></section>
+
+<section class="sec bg-tint" id="avis"><div class="wrap avis">
+  <div class="score">
+    <span class="big">5,0</span><span class="stars" style="--pct:100%" aria-label="5,0 sur 5">★★★★★</span>
+    <p>Note moyenne sur 6 avis Google</p>
+    <a class="btn btn-accent btn-sm" href="https://www.google.com/maps/search/?api=1&query=BDMC+Menuiserie+Charpente+Pau" target="_blank" rel="noopener">Voir les avis sur Google</a>
+  </div>
+  <div>
+    <span class="eyebrow">Avis clients</span>
+    <h2 style="margin-top:10px">Ce que nos clients retiennent</h2>
+    <div class="tags"><span class="tag">Chantier propre</span><span class="tag">Rapide</span><span class="tag">Velux</span><span class="tag">Toiture</span></div>
+    <p class="quote-ph">Vos meilleurs avis Google seront affichés ici, avec le prénom du client.</p>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap zone">
+  <div class="zone-box"><span class="eyebrow">Zone d'intervention</span><h2 style="margin-top:10px;font-size:1.6rem">Trois départements couverts</h2>
+    <h3>Pyrénées-Atlantiques (64)</h3><div class="tags"><span class="tag">Pau</span><span class="tag">Bayonne</span><span class="tag">Orthez</span><span class="tag">Oloron</span><span class="tag">Lescar</span><span class="tag">Biarritz</span><span class="tag tag-etc">et alentours…</span></div>
+    <h3>Landes (40)</h3><div class="tags"><span class="tag">Dax</span><span class="tag">Mont-de-Marsan</span><span class="tag">Aire-sur-l'Adour</span><span class="tag">Saint-Sever</span><span class="tag tag-etc">et alentours…</span></div>
+    <h3>Hautes-Pyrénées (65)</h3><div class="tags"><span class="tag">Tarbes</span><span class="tag">Lourdes</span><span class="tag">Vic-en-Bigorre</span><span class="tag">Bagnères</span><span class="tag tag-etc">et alentours…</span></div></div>
+  <div class="hours"><span class="eyebrow">Contact</span>
+    <dl><dt>Téléphone</dt><dd><a href="tel:+33638465824">06 38 46 58 24</a></dd><dt>E-mail</dt><dd><a href="mailto:accueil.bdmc@gmail.com">accueil.bdmc@gmail.com</a></dd><dt>Horaires</dt><dd>Lun–ven</dd><dt>Secteur</dt><dd>64 · 40 · 65</dd></dl>
+  </div>
+</div></section>
+
+<section class="sec bg-tint" id="faq"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Questions fréquentes</span><h2>Vous vous demandez peut-être…</h2></div>
+  <div class="faq"><details><summary>Le devis est-il gratuit ?</summary><p>Oui, le devis est gratuit et sans engagement. Le prix est validé avec vous avant le début des travaux.</p></details><details><summary>Quels types de travaux faites-vous ?</summary><p>Dépannages, petits et moyens travaux, agencement sur mesure : décrivez votre besoin, on vous dit franchement si c&#x27;est faisable.</p></details><details><summary>Quelles communes couvrez-vous ?</summary><p>Nous intervenons dans tout le département des Pyrénées-Atlantiques (64), des Landes (40) et des Hautes-Pyrénées (65) : Pau, Bayonne, Orthez, Oloron, Dax, Mont-de-Marsan, Tarbes, Lourdes et leurs alentours.</p></details><details><summary>Combien de temps pour avoir une réponse ?</summary><p>En général sous 24 h ouvrées. Pour une urgence, appelez directement au 06 38 46 58 24.</p></details></div>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <div><h2>Un projet ou une urgence ?</h2><p>Appelez directement ou demandez votre devis gratuit.</p></div>
+  <div class="cta-row" style="margin:0"><a class="btn btn-dark" href="tel:+33638465824"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 38 46 58 24</a><a class="btn btn-ghost" href="#devis">Devis en ligne</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© BDMC Menuiserie Charpente · Pyrénées-Atlantiques, Landes, Hautes-Pyrénées</span>
+  <span><a href="#top">Mentions légales</a> · Site réalisé par Colin</span>
+</div></footer>
+
+<div class="mbar"><a class="btn btn-dark" href="tel:+33638465824"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a><a class="btn btn-accent" href="#devis">Devis gratuit</a></div>
+
+<script>
+document.getElementById('devis').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=this, manque=['nom','tel'].filter(function(id){return !f.querySelector('#'+id).value.trim();});
+  if(manque.length){f.querySelector('#'+manque[0]).focus();return;}
+  document.getElementById('ok').hidden=false;
+});
+</script>
+</body></html>
